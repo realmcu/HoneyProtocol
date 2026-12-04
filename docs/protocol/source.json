@@ -99,7 +99,7 @@
       "filename": "0x15-god-mode.rst",
       "title": "0x15 上帝权限命令",
       "command": "15",
-      "status": "草案。特权调试通道，用于手机直接触发设备侧受限操作；当前只定义封包与 Key 分配，子命令细节待补充。",
+      "status": "草案。特权调试通道。系统配置更新使用 REQUEST / READY / DATA / END / RESULT 五个 Key 完成分片传输与整包校验；镜像写入配置分区的流程待补充。",
       "source": "RST"
     },
     {
