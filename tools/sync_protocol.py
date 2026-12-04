@@ -25,6 +25,7 @@ RST_SOURCED_DOCUMENTS = (
     ("0x12-simulator.rst", "0x12 模拟数据命令", "12"),
     ("0x13-audio.rst", "0x13 音频命令", "13"),
     ("0x14-audio-stream-upload.rst", "0x14 音频上传命令", "14"),
+    ("0x15-god-mode.rst", "0x15 上帝权限命令", "15"),
 )
 
 MANUAL_DOCUMENTS = (

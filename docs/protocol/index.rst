@@ -73,6 +73,10 @@ L2 Command 详解
      - :doc:`音频上传命令 <0x14-audio-stream-upload>`
      - 第一版本
      - RST
+   * - ``0x15``
+     - :doc:`上帝权限命令 <0x15-god-mode>`
+     - 草案
+     - RST
 
 .. note::
 
@@ -98,3 +102,4 @@ L2 Command 详解
    0x12-simulator
    0x13-audio
    0x14-audio-stream-upload
+   0x15-god-mode
