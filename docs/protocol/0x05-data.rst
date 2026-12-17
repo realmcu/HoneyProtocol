@@ -1,6 +1,6 @@
 :tocdepth: 2
 
-0x05 数据命令
+0x05 健康数据
 =============
 
 .. container:: doc-status

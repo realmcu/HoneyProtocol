@@ -18,7 +18,7 @@ RST_SOURCED_DOCUMENTS = (
     ("0x02-settings.rst", "0x02 设置命令", "02"),
     ("0x03-bind.rst", "0x03 绑定命令", "03"),
     ("0x04-notification.rst", "0x04 通知命令", "04"),
-    ("0x05-data.rst", "0x05 数据命令", "05"),
+    ("0x05-data.rst", "0x05 健康数据", "05"),
     ("0x06-factory-test.rst", "0x06 工厂测试命令", "06"),
     ("0x0a-log.rst", "0x0A 日志命令", "0A"),
     ("0x11-measurement.rst", "0x11 点测命令", "11"),
@@ -26,6 +26,7 @@ RST_SOURCED_DOCUMENTS = (
     ("0x13-audio.rst", "0x13 音频命令", "13"),
     ("0x14-audio-stream-upload.rst", "0x14 音频上传命令", "14"),
     ("0x15-god-mode.rst", "0x15 上帝权限命令", "15"),
+    ("0x16-status.rst", "0x16 获取状态命令", "16"),
 )
 
 MANUAL_DOCUMENTS = (
@@ -49,7 +50,7 @@ PACKET_WITH_GAP = re.compile(
 )
 RELATED_DOCUMENTS = {
     "ws-protocol-notify.md": ("通知命令", "0x04-notification"),
-    "ws-protocol-data.md": ("数据命令", "0x05-data"),
+    "ws-protocol-data.md": ("健康数据", "0x05-data"),
     "ws-protocol-measure.md": ("点测命令", "0x11-measurement"),
     "ws-protocol-settings-commands.md": ("设置命令", "0x02-settings"),
     "ws-protocol-bind.md": ("绑定命令", "0x03-bind"),

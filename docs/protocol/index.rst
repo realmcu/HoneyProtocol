@@ -26,7 +26,7 @@ L2 Command 详解
      - 第一版本
      - RST
    * - ``0x05``
-     - :doc:`数据命令 <0x05-data>`
+     - :doc:`健康数据 <0x05-data>`
      - 第一版本
      - RST
    * - ``0x06``
@@ -77,6 +77,10 @@ L2 Command 详解
      - :doc:`上帝权限命令 <0x15-god-mode>`
      - 草案
      - RST
+   * - ``0x16``
+     - :doc:`获取状态命令 <0x16-status>`
+     - 第一版本
+     - RST
 
 .. note::
 
@@ -103,3 +107,4 @@ L2 Command 详解
    0x13-audio
    0x14-audio-stream-upload
    0x15-god-mode
+   0x16-status
