@@ -544,6 +544,7 @@ class ProtocolRenderingTests(unittest.TestCase):
                 "0x14-audio-stream-upload.rst",
                 "0x15-god-mode.rst",
                 "0x16-status.rst",
+                "0x17-debug.rst",
             ],
         )
         self.assertEqual(

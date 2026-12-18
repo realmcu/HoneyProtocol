@@ -81,6 +81,10 @@ L2 Command 详解
      - :doc:`获取状态命令 <0x16-status>`
      - 第一版本
      - RST
+   * - ``0x17``
+     - :doc:`调试命令 <0x17-debug>`
+     - 第一版本
+     - RST
 
 .. note::
 
@@ -108,3 +112,4 @@ L2 Command 详解
    0x14-audio-stream-upload
    0x15-god-mode
    0x16-status
+   0x17-debug

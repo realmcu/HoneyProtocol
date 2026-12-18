@@ -11,7 +11,8 @@
     "0x13-audio.rst",
     "0x14-audio-stream-upload.rst",
     "0x15-god-mode.rst",
-    "0x16-status.rst"
+    "0x16-status.rst",
+    "0x17-debug.rst"
   ],
   "appendix": [
     "weather-types.rst",
@@ -108,6 +109,13 @@
       "title": "0x16 获取状态命令",
       "command": "16",
       "status": "第一版本。按需查询设备当前状态：电量、充电状态与电池电压。",
+      "source": "RST"
+    },
+    {
+      "filename": "0x17-debug.rst",
+      "title": "0x17 调试命令",
+      "command": "17",
+      "status": "第一版本。调试数据查询；读取六轴传感器（重力加速度 + 角速度），每次返回 20 个连续采样点。",
       "source": "RST"
     },
     {
