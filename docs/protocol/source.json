@@ -12,7 +12,8 @@
     "0x14-audio-stream-upload.rst",
     "0x15-god-mode.rst",
     "0x16-status.rst",
-    "0x17-debug.rst"
+    "0x17-debug.rst",
+    "0x18-gesture.rst"
   ],
   "appendix": [
     "weather-types.rst",
@@ -116,6 +117,13 @@
       "title": "0x17 调试命令",
       "command": "17",
       "status": "第一版本。调试数据查询；读取六轴传感器（重力加速度 + 角速度）。支持单次查询，以及开始后持续推送：每 20 个新采样点送一帧，直到手机停止或 BLE 断开。",
+      "source": "RST"
+    },
+    {
+      "filename": "0x18-gesture.rst",
+      "title": "0x18 手势命令",
+      "command": "18",
+      "status": "第一版本。捏一捏（double pinch）手势事件上报与状态查询。设备检测到一次捏一捏后主动推送 PINCH_EVENT；手机也可查询最近一次结果。",
       "source": "RST"
     },
     {

@@ -28,6 +28,7 @@ RST_SOURCED_DOCUMENTS = (
     ("0x15-god-mode.rst", "0x15 上帝权限命令", "15"),
     ("0x16-status.rst", "0x16 获取状态命令", "16"),
     ("0x17-debug.rst", "0x17 调试命令", "17"),
+    ("0x18-gesture.rst", "0x18 手势命令", "18"),
 )
 
 MANUAL_DOCUMENTS = (

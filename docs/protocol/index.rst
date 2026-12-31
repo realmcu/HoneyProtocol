@@ -85,6 +85,10 @@ L2 Command 详解
      - :doc:`调试命令 <0x17-debug>`
      - 第一版本
      - RST
+   * - ``0x18``
+     - :doc:`手势命令 <0x18-gesture>`
+     - 第一版本
+     - RST
 
 .. note::
 
@@ -113,3 +117,4 @@ L2 Command 详解
    0x15-god-mode
    0x16-status
    0x17-debug
+   0x18-gesture
